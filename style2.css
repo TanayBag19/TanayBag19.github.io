@@ -1,4 +1,4 @@
-/* Basic reset and body styling */
+
 * {
     margin: 0;
     padding: 0;
@@ -24,7 +24,7 @@ section {
     padding: 80px 50px;
 }
 
-/* Header and Navigation */
+
 header {
     position: fixed;
     top: 0;
@@ -72,8 +72,6 @@ header {
     width: 100%;
 }
 
-
-/* Home Section */
 .home {
     display: flex;
     justify-content: space-around;
@@ -149,7 +147,6 @@ header {
     animation: zoomIn 1s forwards;
 }
 
-/* Shared Heading for Sections */
 .heading {
     text-align: center;
     font-size: 40px;
@@ -161,7 +158,6 @@ header {
     color: #00aaff;
 }
 
-/* Services Section */
 .services {
     background-color: #f4f4f4;
 }
@@ -205,7 +201,6 @@ header {
     line-height: 1.6;
 }
 
-/* Skills Section */
 .skills {
     background-color: #f9f9f9;
 }
@@ -240,7 +235,6 @@ header {
     border-radius: 5px;
 }
 
-/* Education Section */
 .education {
     background-color: #f4f4f4;
 }
@@ -320,7 +314,6 @@ header {
     color: #777;
 }
 
-/* Contact Section */
 .contact {
     background-color: #f9f9f9;
 }
@@ -361,7 +354,6 @@ header {
     cursor: pointer;
 }
 
-/* Footer */
 .footer {
     background: #333;
     color: white;
@@ -491,4 +483,5 @@ body.dark-mode .home-img img {
 /* Social icons in Dark Mode */
 body.dark-mode .social-icons a {
     color: #e0e0e0;
+
 }

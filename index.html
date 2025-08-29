@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style2.css">
+    <title>Tanay | Portfolio Website</title>
+    
+</head>
+
+<body>
+    <header>
+        <a href="#home" class="logo">TANAY</a>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#services">Services</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div id="darkModeToggle" class="dark-mode-toggle">
+            <i class="fa-solid fa-moon"></i>
+        </div>
+    </header>
+
+    <section class="home" id="home">
+        <div class="home-img">
+            <img src="mypic.jpg" alt="Portfolio Image">
+        </div>
+        <div class="home-content">
+            <h1>Hi, It's <span>TANAY</span></h1>
+            <h3 class="typing-text">I'm a <span></span></h3>
+            <p>I am a passionate developer and designer with a knack for creating elegant solutions in the least amount of time. Dedicated to driving innovation with a focus on user-centric design and functionality.</p>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/tanay-bag-1213942ab/"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/TanayBag19"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+            <a href="#contact" class="btn">Hire me</a>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <h2 class="heading">Services</h2>
+        <div class="services-container">
+            <div class="service-box">
+                <i class="fa-solid fa-code"></i>
+                <h3>Web Development</h3>
+                <p>I am a computer science student and aspiring web developer passionate about building clean, responsive, and user-friendly websites</p>
+            </div>
+            <div class="service-box">
+                <i class="fa-solid fa-palette"></i>
+                <h3>UI/UX Design</h3>
+                <p>I enjoy crafting interfaces that are simple, intuitive, and visually appealing, focusing on user experience as much as functionality.</p>
+            </div>
+            <div class="service-box">
+                <i class="fa-solid fa-mobile-alt"></i>
+                <h3>App Development</h3>
+                <p>I am exploring Android app development with Java, focusing on creating lightweight, user-friendly, and functional mobile applications</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills" id="skills">
+        <h2 class="heading">Skills</h2>
+        <div class="skills-container">
+            <div class="skill-bar">
+                <div class="skill-info">
+                    <span>HTML</span>
+                    <span>85%</span>
+                </div>
+                <div class="bar">
+                    <span style="width: 85%;"></span>
+                </div>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-info">
+                    <span>CSS</span>
+                    <span>65%</span>
+                </div>
+                <div class="bar">
+                    <span style="width: 65%;"></span>
+                </div>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-info">
+                    <span>Java</span>
+                    <span>60%</span>
+                </div>
+                <div class="bar">
+                    <span style="width: 60%;"></span>
+                </div>
+            </div>
+            <div class="skill-bar">
+                <div class="skill-info">
+                    <span>C</span>
+                    <span>85%</span>
+                </div>
+                <div class="bar">
+                    <span style="width: 85%;"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="education" id="education">
+        <h2 class="heading">Education</h2>
+        <div class="timeline">
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h3>Bachelor of Technology - Computer Science</h3>
+                    <p>Academy of Technology, AdiSaptagram</p>
+                    <span class="date">2023 - 2027</span>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <h3>Higher Secondary</h3>
+                    <p>Nalikul DeshBandhu Bani Mandir, Nalikul</p>
+                    <span class="date">2020 - 2022</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+    <h2 class="heading">Contact <span>Me</span></h2>
+    
+    <form action="https://formspree.io/f/mvgbzjnr" method="POST">
+        <div class="input-box">
+            <input type="text" name="name" placeholder="Full Name" required>
+            <input type="email" name="email" placeholder="Email" required>
+        </div>
+        
+        <textarea name="message" cols="30" rows="10" placeholder="Your Message" required></textarea>
+        
+        <input type="submit" value="Send Message" class="btn">
+    </form>
+</section>
+
+    <footer class="footer">
+        <p>&copy; 2025 Tanay. All Rights Reserved.(LOL)</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
